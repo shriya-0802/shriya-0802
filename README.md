@@ -17,21 +17,12 @@
 
 <p align="center">
 
-<a href="https://www.instagram.com/shriya__niki08">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-</a>
+
 
 <a href="https://www.linkedin.com/in/shriya-mohanty-513502278">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
-<a href="https://www.reddit.com/user/shriya_0802/">
-  <img src="https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white" />
-</a>
-
-<a href="https://x.com/shriyamohanty08">
-  <img src="https://img.shields.io/badge/X-black?style=for-the-badge&logo=X&logoColor=white" />
-</a>
 
 <a href="mailto:shriya.mohanty2004@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
