@@ -1,53 +1,71 @@
-# 💫 About Me:
-🔭 I’m currently working on<br>Building scalable, AI-powered and cloud-native applications<br>👯 I’m looking to collaborate on<br>Projects involving AI/LLMs, full-stack development, or cloud systems, especially anything related to real-time data processing, developer tools, or intelligent automation platforms.<br>🌱 I’m currently learning<br>Advanced LLM architectures (RAG, LangChain pipelines), cloud infrastructure (AWS ECS, Docker), and microservices-based backend systems.<br>💬 Ask me about<br>Full-stack development (React, Next.js, Node.js), building dashboards with Power BI, AI/ML projects, or how to design and deploy real-time, data-driven applications.<br>⚡ Fun fact<br>I blend tech with creativity, I’m not just into building systems, but also enjoy public speaking, debating, and singing, which helps me communicate ideas effectively.
+# Hi, I'm Shriya Mohanty 👋
 
-# 📄 Resume
+**Software Engineer — Java Spring Boot | Python | JavaScript | AI/LLM Integration | AWS**
 
-<p align="center">
-  <a href="https://drive.google.com/file/d/1hlxQFL9fRyr5UlHKHmh3GABj2ZisUHwq/view" target="_blank">
-    <img src="https://img.shields.io/badge/View%20Resume-0A66C2?style=for-the-badge&logo=readme&logoColor=white"/>
-  </a>
-  <a href="https://drive.google.com/uc?export=download&id=1hlxQFL9fRyr5UlHKHmh3GABj2ZisUHwq">
-    <img src="https://img.shields.io/badge/Download%20Resume-FF0000?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/>
-  </a>
-</p>
-
-
-## 🌐 Socials
-
-<p align="center">
-
-
-
-<a href="https://www.linkedin.com/in/shriya-mohanty-513502278">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-
-<a href="mailto:shriya.mohanty2004@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-</p>
-
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=Hibernate&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Context-API](https://img.shields.io/badge/Context--Api-000000?style=for-the-badge&logo=react) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white)
-# 📊 GitHub Stats:
-
-<img src="https://github-readme-stats.vercel.app/api?username=shriya-0802&show_icons=true&theme=tokyonight" />
-
-<img src="https://streak-stats.demolab.com?user=shriya-0802&theme=tokyonight" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shriya-0802&layout=compact&theme=tokyonight" />
+📍 Bengaluru, India · 📧 [shriya.mohanty082004@gmail.com](mailto:shriya.mohanty082004@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/shriya-mohanty-513502278) · 🐙 [GitHub](https://github.com/YOUR_GITHUB_USERNAME) · 🧩 [LeetCode](https://leetcode.com/u/YOUR_LEETCODE_USERNAME)
 
 ---
 
-# 🔝 Profile Views & Stats
+## About Me
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=shriya-0802&label=Profile%20views&color=0e75b6&style=flat" />
-</p>
+I'm a Computer Science and Engineering student at **Vellore Institute of Technology, Chennai** (2022–2026) with strong CS fundamentals in Data Structures, Algorithms, OOP, DBMS, and System Design. I enjoy building clean, reliable software across backend services, cloud infrastructure, and AI/LLM workflows.
 
-<p align="center">
-  <img src="https://img.shields.io/github/followers/shriya-0802?label=Followers&style=for-the-badge" />
-</p>
+- ⚙️ **Backend & Cloud:** Building microservices and automated pipelines with **Java (Spring Boot)**, **Python**, **JavaScript/TypeScript**, and **AWS (S3, ECS, Fargate, ECR)**
+- 🤖 **AI / LLM Engineering:** Integrating **Gemini** and **Groq** APIs with **LangChain**, **RAG**, and prompt design
+- 📈 **Measured Impact:** Delivered a **40% faster** deployment pipeline, **25% lower** LLM response latency, and **92% model accuracy** on a computer vision system
+
+---
+
+## Featured Projects
+
+### [Vercel-like Deployment Platform](https://github.com/YOUR_GITHUB_USERNAME/YOUR_DEPLOYMENT_PLATFORM_REPO)
+`Java` · `Docker` · `Amazon ECS` · `AWS Fargate` · `Amazon ECR` · `AWS S3` · `Redis` · `CI/CD`
+- Designed and built a cloud-native platform automating frontend build and release steps across **50+ GitHub repositories**.
+- Developed Docker-based microservices on **Amazon ECS, AWS Fargate, Amazon ECR, and AWS S3** for scalable delivery.
+- Reduced deployment time by **40%** while keeping infrastructure cost below **$0.01 per deployment**.
+- Authored technical design documentation adopted by **3+ engineering teams**.
+
+### [Email Writer Assistant](https://github.com/YOUR_GITHUB_USERNAME/YOUR_EMAIL_WRITER_REPO)
+`Java 17` · `Spring Boot 3.3.5` · `REST API` · `React 18.3` · `Chrome Extension (MV3)` · `Gemini AI`
+- Engineered a full-stack email automation tool with **Java 17**, **Spring Boot 3.3.5**, and **React 18.3**.
+- Integrated **Google Gemini AI** with prompt design for context-aware replies across **5 tone styles** (including professional, friendly, and formal).
+- Shipped a **Manifest V3 Chrome Extension** (adding an AI Reply button inside Gmail) backed by **2 RESTful API formats** (JSON and plain text).
+
+### [Cursor IDE AI Frontend Project Generator](https://github.com/YOUR_GITHUB_USERNAME/YOUR_CURSOR_GENERATOR_REPO)
+`Node.js` · `React` · `Next.js` · `Groq LLM APIs`
+- Built an AI-powered CLI tool that generates **React**, **Next.js**, and **Vite** frontend apps from natural language prompts via **Groq LLM APIs**.
+- Cut frontend boilerplate setup time by **~70%**, adopted by **5+ student teams** during 48-hour hackathons.
+
+---
+
+## Experience
+
+| Role | Organization | Timeline | Highlights |
+| :--- | :--- | :--- | :--- |
+| **Data Analyst Intern** | Bourntec Solutions Inc., Bhubaneswar | May 2025 – Jun 2025 | Built real-time Power BI aviation dashboards across **10+ routes** (REST API, Excel, GIS); automated workflows to cut report generation time by **40%** and improved dashboard load performance by **30%**; informed **2 route optimization decisions**. |
+| **Data and AI Intern** | CSM Tech, India | Jun 2024 – Jul 2024 | Built **LangChain RAG** pipelines lowering LLM latency by **25%**; automated Python data workflows saving **15+ hours/week**; built Power BI dashboards cutting turnaround time by **50%**; documented **10+ workflows** and mentored **3 junior interns**. |
+| **Research Intern** | IIT Bhubaneswar, India | May 2024 – Jul 2024 | Built deep learning license plate recognition models with **92% accuracy**; integrated multi-sensor video analytics into **VISHLESHNAM** (**3+ use cases**); reduced false positives by **30%** across **10,000+ frames**; documented **2 research outputs**. |
+
+---
+
+## Technical Skills
+
+| Area | Technologies & Practices |
+| :--- | :--- |
+| **Languages** | Java, Python (Scripting & Automation), JavaScript, TypeScript, SQL, C++ |
+| **Frameworks** | Spring Boot, React.js, Next.js, React Native, Node.js, Express.js |
+| **AI / LLM** | LLM APIs (Gemini, Groq), Prompt Design, RAG, LangChain, NLP, TensorFlow, Keras |
+| **Databases & BI** | MySQL, MongoDB (NoSQL), Redis (NoSQL), Power BI |
+| **Cloud & DevOps** | AWS (S3, ECS, Fargate, ECR), Docker, CI/CD, Git, GitHub |
+| **CS Fundamentals** | Data Structures, Algorithms, OOP, DBMS, System Design, RESTful APIs, Microservices |
+| **Engineering Practices** | SDLC, Agile/Scrum, Version Control, Build & Deployment, Automation, Debugging & Troubleshooting, Technical Documentation, AI-Assisted Development |
+
+---
+
+## Education & Certifications
+
+- **B.Tech in Computer Science and Engineering** — *Vellore Institute of Technology, Chennai* (2022 – 2026) · **CGPA:** 8.23/10
+- **Certifications (Google, 2024):**
+  - Introduction to Generative AI
+  - Introduction to Large Language Models
+  - Vector Search and Embeddings
