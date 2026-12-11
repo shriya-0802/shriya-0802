@@ -18,10 +18,10 @@
   <a href="mailto:shriya.mohanty082004@gmail.com">
     <img src="https://img.shields.io/badge/Email-34D399?style=for-the-badge&logo=gmail&logoColor=050811" alt="Email" />
   </a>
-  <a href="https://github.com/YOUR_GITHUB_USERNAME">
+  <a href="https://github.com/shriya-0802">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="https://leetcode.com/u/YOUR_LEETCODE_USERNAME">
+  <a href="https://leetcode.com/u/user2213vM/">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=050811" alt="LeetCode" />
   </a>
 </p>
