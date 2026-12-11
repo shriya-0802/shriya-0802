@@ -236,13 +236,7 @@ $ create-ui "build analytics dashboard" --provider=groq
 }
 ```
 
-<div align="center">
-  <p>
-    <img src="https://img.shields.io/badge/Google_(2024)-Intro_to_Generative_AI-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Introduction to Generative AI" />
-    <img src="https://img.shields.io/badge/Google_(2024)-Intro_to_Large_Language_Models-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Introduction to Large Language Models" />
-    <img src="https://img.shields.io/badge/Google_(2024)-Vector_Search_%26_Embeddings-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Vector Search and Embeddings" />
-  </p>
-</div>
+
 
 <!--
   =============================================================================
