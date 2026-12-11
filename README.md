@@ -1,16 +1,16 @@
 <div align="center">
 
-<!-- Animated Waving Gradient Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:2563EB,100:7C3AED&height=220&section=header&text=Shriya%20Mohanty&fontSize=46&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20Java%20Spring%20Boot%20%E2%80%A2%20AI%2FLLM%20%E2%80%A2%20AWS&descAlignY=62&descSize=16" width="100%" alt="Shriya Mohanty Header Banner" />
-
-<!-- Animated Typing SVG -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&lines=Software+Engineer+%E2%80%A2+Java+Spring+Boot+%7C+Python+%7C+TypeScript;Cloud+%26+DevOps+Builder+%E2%80%A2+AWS+(ECS%2C+Fargate%2C+ECR%2C+S3)+%26+Docker;AI+%26+LLM+Engineer+%E2%80%A2+Gemini+%7C+Groq+%7C+LangChain+%7C+RAG;B.Tech+CSE+%40+VIT+Chennai+(2022%E2%80%932026)+%7C+CGPA+8.23%2F10" alt="Animated Typing Headline" />
-</a>
+<!-- Custom Animated Hero Banner with Live System Architecture Flow -->
+<img src="./assets/hero-banner.svg" width="100%" alt="Shriya Mohanty — Software Engineer Banner" />
 
 <br />
 
-<!-- Social & Profile Badges -->
+<!-- Animated Terminal Typing Subtitle -->
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=860&lines=Software+Engineer+%E2%80%A2+Java+Spring+Boot+%7C+Python+%7C+TypeScript;Cloud+%26+DevOps+Builder+%E2%80%A2+AWS+(ECS%2C+Fargate%2C+ECR%2C+S3)+%26+Docker;AI+%26+LLM+Engineer+%E2%80%A2+Gemini+%7C+Groq+%7C+LangChain+%7C+RAG;40%25+Faster+Deploys+%E2%80%A2+25%25+Lower+LLM+Latency+%E2%80%A2+92%25+CV+Accuracy" alt="Animated Typing Headline" />
+</a>
+
+<!-- Social & Coding Profile Pills -->
 <p>
   <a href="https://www.linkedin.com/in/shriya-mohanty-513502278">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -28,28 +28,21 @@
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="100%" alt="Animated Divider" />
+<img src="./assets/divider-pulse.svg" width="100%" alt="Animated Divider" />
 
-## 👨‍💻 About Me
+## 👨‍💻 Developer Profile & Impact Telemetry
 
-<img align="right" width="320" src="https://user-images.githubusercontent.com/74038190/212750999-42ff8a64-dad8-4772-9648-849968543991.gif" alt="Developer Coding Animation" />
+<div align="center">
+  <img src="./assets/terminal-about.svg" width="100%" alt="Animated Developer Terminal and Impact Metrics" />
+</div>
 
-- 🎓 **Education:** B.Tech in Computer Science & Engineering at **Vellore Institute of Technology, Chennai** (`2022–2026` · CGPA `8.23/10`)
-- 📍 **Based in:** Bengaluru, India
-- ⚙️ **Backend & Cloud:** Building scalable services, REST APIs, and containerized pipelines with **Java (Spring Boot)**, **Python**, **Node.js**, **Docker**, and **AWS (S3, ECS, Fargate, ECR)**
-- 🤖 **AI & LLM Systems:** Shipping **LangChain RAG** pipelines, **Gemini** & **Groq** prompt workflows, and computer vision models
-- 🚀 **Key Impact:** Delivered **40% faster** deployments, **25% lower** LLM response latency, and **92% recognition accuracy** on a CV system
-- 📫 **Reach out:** [shriya.mohanty082004@gmail.com](mailto:shriya.mohanty082004@gmail.com)
+<img src="./assets/divider-pulse.svg" width="100%" alt="Animated Divider" />
 
-<br clear="right" />
-
-<img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="100%" alt="Animated Divider" />
-
-## 🛠️ Tech Stack & Tools
+## 🛠️ Technical Ecosystem
 
 <div align="center">
 
-<!-- Full-Color Developer Skill Icons -->
+<!-- Full-Color Vector Dev Icons -->
 <a href="https://skillicons.dev">
   <img src="https://skillicons.dev/icons?i=java,spring,py,js,ts,cpp,react,nextjs,nodejs,express,aws,docker,tensorflow,mysql,mongodb,redis,git,github&perline=9&theme=dark" alt="Tech Stack Icons" />
 </a>
@@ -69,99 +62,99 @@
   <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="CI/CD" />
 </p>
 
-**Core CS & Practices:** `Data Structures & Algorithms` · `OOP` · `DBMS` · `System Design` · `RESTful APIs` · `Microservices` · `SDLC` · `Agile/Scrum` · `Technical Documentation`
+`Data Structures & Algorithms` · `OOP` · `DBMS` · `System Design` · `RESTful APIs` · `Microservices` · `SDLC` · `Agile/Scrum` · `Technical Documentation`
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="100%" alt="Animated Divider" />
+<img src="./assets/divider-pulse.svg" width="100%" alt="Animated Divider" />
 
-## 🚀 Featured Engineering Projects
+## 🚀 Featured Engineering Systems
 
-### ☁️ [Vercel-like Deployment Platform](https://github.com/YOUR_GITHUB_USERNAME/YOUR_DEPLOYMENT_PLATFORM_REPO)
+<div align="center">
+
+<!-- Animated 3-Card Project Architecture Showcase -->
+<img src="./assets/projects-showcase.svg" width="100%" alt="Featured Engineering Projects Showcase" />
+
+<br />
+
+<!-- Direct Repository Links -->
 <p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Amazon_ECS-FF9900?style=flat-square" alt="Amazon ECS" />
-  <img src="https://img.shields.io/badge/AWS_Fargate-FF9900?style=flat-square" alt="AWS Fargate" />
-  <img src="https://img.shields.io/badge/Amazon_ECR-FF9900?style=flat-square" alt="Amazon ECR" />
-  <img src="https://img.shields.io/badge/AWS_S3-569A31?style=flat-square" alt="AWS S3" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
-  <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="CI/CD" />
+  <a href="https://github.com/YOUR_GITHUB_USERNAME/YOUR_DEPLOYMENT_PLATFORM_REPO">
+    <img src="https://img.shields.io/badge/Repo:_Vercel--like_Deploy_Platform-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Vercel-like Deployment Platform Repo" />
+  </a>
+  <a href="https://github.com/YOUR_GITHUB_USERNAME/YOUR_EMAIL_WRITER_REPO">
+    <img src="https://img.shields.io/badge/Repo:_Email_Writer_Assistant-0F172A?style=for-the-badge&logo=github&logoColor=C084FC" alt="Email Writer Assistant Repo" />
+  </a>
+  <a href="https://github.com/YOUR_GITHUB_USERNAME/YOUR_CURSOR_GENERATOR_REPO">
+    <img src="https://img.shields.io/badge/Repo:_Cursor_AI_Generator-0F172A?style=for-the-badge&logo=github&logoColor=34D399" alt="Cursor IDE AI Frontend Project Generator Repo" />
+  </a>
 </p>
 
-- Automated manual frontend build and release workflows across **50+ GitHub repositories**.
-- Architected Docker-based microservices on **Amazon ECS, AWS Fargate, Amazon ECR, and AWS S3** for scalable delivery.
-- Sped up deployment time by **40%** while keeping infrastructure cost below **$0.01 per deployment**.
-- Produced technical design documentation adopted by **3+ engineering teams** for reproducible deployments.
+</div>
 
----
+<details>
+<summary><strong>📐 Expand Project Architecture &amp; Engineering Details</strong></summary>
 
-### ✉️ [Email Writer Assistant](https://github.com/YOUR_GITHUB_USERNAME/YOUR_EMAIL_WRITER_REPO)
-<p>
-  <img src="https://img.shields.io/badge/Java_17-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java 17" />
-  <img src="https://img.shields.io/badge/Spring_Boot_3.3.5-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot 3.3.5" />
-  <img src="https://img.shields.io/badge/React_18.3-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React 18.3" />
-  <img src="https://img.shields.io/badge/Chrome_Extension_MV3-4285F4?style=flat-square&logo=googlechrome&logoColor=white" alt="Chrome Extension MV3" />
-  <img src="https://img.shields.io/badge/Gemini_AI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini AI" />
-</p>
+1. **Vercel-like Deployment Platform** (`Java` · `Docker` · `Amazon ECS` · `AWS Fargate` · `Amazon ECR` · `AWS S3` · `Redis` · `CI/CD`)
+   - Automated manual frontend build and release workflows across **50+ GitHub repositories**.
+   - Architected Docker-based microservices on **Amazon ECS, AWS Fargate, Amazon ECR, and AWS S3** for scalable delivery.
+   - Sped up deployment time by **40%** while keeping infrastructure cost below **$0.01 per deployment**.
+   - Produced technical design documentation adopted by **3+ engineering teams**.
 
-- Engineered a full-stack Email Writer Assistant using **Java 17**, **Spring Boot 3.3.5**, and **React 18.3**.
-- Leveraged **Google Gemini AI** and prompt design for context-aware replies across **5 tone styles** (professional, friendly, formal, etc.).
-- Shipped a **Manifest V3 Chrome Extension** (`AI Reply` button inside Gmail) and **2 RESTful API formats** (JSON and text).
+2. **Email Writer Assistant** (`Java 17` · `Spring Boot 3.3.5` · `REST API` · `React 18.3` · `Chrome Extension MV3` · `Gemini AI`)
+   - Engineered a full-stack Email Writer Assistant using **Java 17**, **Spring Boot 3.3.5**, and **React 18.3**.
+   - Leveraged **Google Gemini AI** and prompt design for context-aware replies across **5 tone styles** (professional, friendly, formal).
+   - Shipped a **Manifest V3 Chrome Extension** (`AI Reply` button in Gmail) and **2 RESTful API endpoint formats** (JSON, text).
 
----
+3. **Cursor IDE AI Frontend Project Generator** (`Node.js` · `React` · `Next.js` · `Vite` · `Groq LLM APIs`)
+   - Launched an AI-powered CLI tool generating **React**, **Next.js**, and **Vite** frontend apps from natural language prompts via **Groq LLM APIs**.
+   - Trimmed frontend boilerplate time by **~70%**, driving adoption among **5+ student teams** in 48-hour hackathons.
 
-### ⚡ [Cursor IDE AI Frontend Project Generator](https://github.com/YOUR_GITHUB_USERNAME/YOUR_CURSOR_GENERATOR_REPO)
-<p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
-  <img src="https://img.shields.io/badge/Groq_LLM_APIs-F55036?style=flat-square" alt="Groq LLM APIs" />
-</p>
+</details>
 
-- Launched an AI-powered CLI tool generating **React**, **Next.js**, and **Vite** frontend apps from natural language prompts via **Groq LLM APIs**.
-- Trimmed frontend boilerplate time by **~70%**, driving adoption among **5+ student teams** in 48-hour hackathons.
+<img src="./assets/divider-pulse.svg" width="100%" alt="Animated Divider" />
 
-<img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="100%" alt="Animated Divider" />
+## 💼 Experience & Research Timeline
 
-## 💼 Experience
+<div align="center">
+  <img src="./assets/experience-timeline.svg" width="100%" alt="Animated Experience and Research Timeline" />
+</div>
 
-### 📊 Data Analyst Intern · *Bourntec Solutions Inc., Bhubaneswar, India* (`May 2025 – Jun 2025`)
-- Developed real-time aviation analytics dashboards in **Power BI**, integrating **REST API**, **Excel**, and **GIS** data across **10+ routes**.
-- Automated manual dashboard refresh and reporting workflows, cutting report generation time by **40%**.
-- Optimized Import and DirectQuery data models for **30% faster** dashboard loads and informed **2 route optimization decisions** with **5+ stakeholders**.
+<details>
+<summary><strong>📄 Expand Full Internship &amp; Research Highlights</strong></summary>
 
-### 🤖 Data and AI Intern · *CSM Tech, India* (`Jun 2024 – Jul 2024`)
-- Built **LangChain-based RAG pipelines**, lowering LLM response latency by **25%**.
-- Automated Python data processing workflows, saving **15+ hours/week** of analyst effort, and delivered enterprise Power BI dashboards cutting reporting turnaround by **50%**.
-- Documented **10+ engineering workflows** while mentoring **3 junior interns**.
+- **Data Analyst Intern — Bourntec Solutions Inc., Bhubaneswar** (`May 2025 – Jun 2025`): Built real-time Power BI aviation analytics dashboards integrating REST API, Excel, and GIS data across **10+ routes**; automated refresh workflows (**-40% report time**), tuned Import/DirectQuery models (**+30% load speed**), and informed **2 route optimization decisions** with **5+ stakeholders**.
+- **Data and AI Intern — CSM Tech, India** (`Jun 2024 – Jul 2024`): Developed **LangChain RAG** pipelines lowering LLM latency by **25%**, automated Python data workflows saving **15+ hrs/week**, delivered enterprise Power BI dashboards cutting reporting turnaround by **50%**, documented **10+ workflows**, and mentored **3 junior interns**.
+- **Research Intern — Indian Institute of Technology Bhubaneswar** (`May 2024 – Jul 2024`): Built deep learning license plate recognition models achieving **92% accuracy**, integrated multi-sensor video analytics into **VISHLESHNAM** across **3+ use cases**, reduced false positives by **30%** across **10,000+ frames** via graph-based evaluation, and authored docs for **2 research outputs**.
 
-### 🔬 Research Intern · *Indian Institute of Technology Bhubaneswar, India* (`May 2024 – Jul 2024`)
-- Built deep learning license plate recognition models achieving **92% recognition accuracy** across varied conditions.
-- Integrated multi-sensor video analytics modules into the **VISHLESHNAM** platform across **3+ research use cases**.
-- Curbed false positive detections by **30%** across **10,000+ video frames** using graph-based evaluation and authored documentation for **2 research outputs**.
+</details>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="100%" alt="Animated Divider" />
+<img src="./assets/divider-pulse.svg" width="100%" alt="Animated Divider" />
 
-## 🏆 Certifications & Education
+## 🎓 Education & Certifications
 
-- 🎓 **Bachelor of Technology, Computer Science and Engineering** (`2022 – 2026`) — *Vellore Institute of Technology, Chennai* · **CGPA:** `8.23/10`
-- 🏅 **Google Certifications (2024):**
-  - Introduction to Generative AI
-  - Introduction to Large Language Models
-  - Vector Search and Embeddings
+<div align="center">
+  <p>
+    <img src="https://img.shields.io/badge/VIT_Chennai-B.Tech_CSE_(2022--2026)-0F172A?style=for-the-badge&logoColor=38BDF8" alt="VIT Chennai B.Tech CSE" />
+    <img src="https://img.shields.io/badge/CGPA-8.23%2F10-10B981?style=for-the-badge" alt="CGPA 8.23/10" />
+  </p>
+  <p>
+    <img src="https://img.shields.io/badge/Google_(2024)-Intro_to_Generative_AI-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Introduction to Generative AI" />
+    <img src="https://img.shields.io/badge/Google_(2024)-Intro_to_Large_Language_Models-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Introduction to Large Language Models" />
+    <img src="https://img.shields.io/badge/Google_(2024)-Vector_Search_%26_Embeddings-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Vector Search and Embeddings" />
+  </p>
+</div>
 
 <!--
   =============================================================================
-  📊 LIVE GITHUB STATS, STREAK, ACTIVITY GRAPH & CONTRIBUTION SNAKE
-  Replace YOUR_GITHUB_USERNAME with your real GitHub username and remove this
-  comment block to activate all live animated GitHub widgets!
+  📈 LIVE GITHUB STATS, STREAK, ACTIVITY GRAPH & CONTRIBUTION SNAKE
+  Replace YOUR_GITHUB_USERNAME below and uncomment this block to activate all
+  live dynamic GitHub cards and the animated contribution snake!
   =============================================================================
 
-<img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="100%" alt="Animated Divider" />
+<img src="./assets/divider-pulse.svg" width="100%" alt="Animated Divider" />
 
-## 📈 GitHub Analytics & Contributions
+## 📈 GitHub Analytics & Contribution Snake
 
 <div align="center">
 
@@ -182,8 +175,16 @@
   <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night&hide_border=true" alt="GitHub Activity Graph" />
 </p>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake.svg" alt="Contribution Snake Animation" />
+</picture>
+
 </div>
 -->
 
-<!-- Animated Waving Footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:2563EB,100:0D1117&height=120&section=footer" width="100%" alt="Footer Wave" />
+<br />
+
+<div align="center">
+  <img src="./assets/footer-banner.svg" width="100%" alt="Shriya Mohanty Footer Banner" />
+</div>
